@@ -1,0 +1,19 @@
+name: RewardSystem
+main: de.gsmgh.rewardsystem.RewardSystem
+version: 1.1
+api-version: 1.19
+author: GSMGH
+description: This plugin will reward the player by absolving a escape room
+commands:
+  stars:
+      description: This command will show you the amount of gained stars as a message in the chat.
+      usage: /stars
+
+  resetstars:
+      description: This command will reset your stars
+      usage: /resetstars
+
+  tpmemories:
+      description: Teleport for the memories room
+      usage: /tpmemories
+      permission: rewardsystem.tpmemories

@@ -1,0 +1,42 @@
+doors:
+  history:
+    monitoredWorld: History
+    doorWorld: Escaperooms
+    x: -9
+    y: -59
+    z: 9
+
+  geography:
+    monitoredWorld: Geography
+    doorWorld: Escaperooms
+    x: -9
+    y: -59
+    z: 12
+
+  culture:
+    monitoredWorld: Culture
+    doorWorld: Escaperooms
+    x: -9
+    y: -59
+    z: 15
+
+  science:
+    monitoredWorld: Science
+    doorWorld: Escaperooms
+    x: -9
+    y: -59
+    z: 18
+
+  politics:
+    monitoredWorld: Politics
+    doorWorld: Escaperooms
+    x: -9
+    y: -59
+    z: 21
+
+  schoolsystems:
+    monitoredWorld: Schoolsystem
+    doorWorld: Escaperooms
+    x: -9
+    y: -59
+    z: 24
